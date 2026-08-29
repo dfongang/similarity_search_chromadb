@@ -41,7 +41,7 @@ def create_recipes_collection():
 # ChromaDB will automatically generate embeddings using the configured embedding function
 def insert_documents(data:list, source:str, collection:chromadb.Collection):
 
-    ids = [f"{source[:-4]}_{index+1}" for index in range(len(data))]
+    ids = [f"{source[:-5]}_{index+1}" for index in range(len(data))]
     collection.add(
         documents=data,
         metadatas=[{"source": source, "category": "recipes"} for _ in range(len(data))],

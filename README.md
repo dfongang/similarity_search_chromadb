@@ -68,7 +68,7 @@ Collection contents:
 Number of documents: 45
 
 Similar documents to: ['pepper']:
-ID:                   african_recipes._8
+ID:                   african_recipes_8
 Document:             Bunny Chow: ...
 Source:               african_recipes.json
 Distance:             0.7044682502746582
