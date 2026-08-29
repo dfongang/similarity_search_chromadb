@@ -1,6 +1,6 @@
 # Similarity Search with ChromaDB
 
-A small Python project demonstrating **semantic similarity search** using [ChromaDB](https://www.trychroma.com/) and a Sentence Transformers embedding model.
+A Python project demonstrating **semantic similarity search** using [ChromaDB](https://www.trychroma.com/) and a Sentence Transformers embedding model.
 
 The project loads recipe data from JSON files, stores the documents in a ChromaDB collection, automatically generates embeddings, and searches for recipes that are semantically similar to user-defined queries.
 
