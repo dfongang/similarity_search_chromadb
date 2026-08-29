@@ -1,0 +1,9 @@
+# Virtual environment
+.venv/
+
+# Visual Studio Code
+.vscode/
+
+# Python cache
+__pycache__/
+*.py[cod]
