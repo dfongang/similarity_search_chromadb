@@ -1,6 +1,6 @@
 """
 Implement the similarity seach across a collection of multiple recipes.
-Chroma DB is used as the vector database
+ChromaDB is used as the vector database
 """
 
 import chromadb
