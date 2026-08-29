@@ -80,7 +80,7 @@ def main():
         print(f"Number of documents: {len(all_items['documents'])}")
 
         # Perform a query to search for the most similar documents
-        query_term = ["pepper"]
+        query_term = ["pepper", "ginger", "peanuts"]
         results = perform_similarity_search(query=query_term, collection=collection)
         # print(f"Results for the query: {str(query_term)}")
         # print(results)
@@ -90,26 +90,26 @@ def main():
             # No similar documents found
             print(f"No similar documents found for the query: {query_term}")
             return
-
-        print(f"Similar documents to: {query_term}:")
-        for id, document, metadata, distance in zip(
-            results['ids'][0],
-            results['documents'][0],
-            results['metadatas'][0],
-            results['distances'][0],
-        ):
-            if not document:
-                print(f"ID:                   {id}")
-                print(f"Document:             Document not available")
-                print(f"Source:               {metadata['source']}")
-                print(f"Distance:             {distance}")
-                print()
-            else:
-                print(f"ID:                   {id}")
-                print(f"Document:             {document}")
-                print(f"Source:               {metadata['source']}")
-                print(f"Distance:             {distance}")
-                print()
+        for query_num in range(len(query_term)):
+            print(f"Similar documents to: {query_term[query_num]}:")
+            for id, document, metadata, distance in zip(
+                results['ids'][query_num],
+                results['documents'][query_num],
+                results['metadatas'][query_num],
+                results['distances'][query_num],
+            ):
+                if not document:
+                    print(f"ID:                   {id}")
+                    print(f"Document:             Document not available")
+                    print(f"Source:               {metadata['source']}")
+                    print(f"Distance:             {distance}")
+                    print()
+                else:
+                    print(f"ID:                   {id}")
+                    print(f"Document:             {document}")
+                    print(f"Source:               {metadata['source']}")
+                    print(f"Distance:             {distance}")
+                    print()
             
             
 
